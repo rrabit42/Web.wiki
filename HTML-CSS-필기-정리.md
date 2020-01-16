@@ -27,9 +27,27 @@ h1 {
    text-align: center;
 }
 </style>
+```
+
 h1: 선언자 selector
 { }: 효과 decorator
 font-size, text-align: 속성 property
 64px, center: 속성값 property value
 
-*
+* Optional tag
+```
+<html> ~ </html>
+<head> ~ </head>
+<body> ~ </body>
+```
+꼭 쓰지 않아도 괜찮지만(?) 파일의 구조가 더 눈에 잘들어옴!
+
+* \<a>: 하이퍼링크(anchor)
+```
+<a href="folder1/page1.html"> ~ </a>
+```
+href: 속성, 그 뒤에 가고 싶은 주소는 속성 값  
+target="_blank" 속성은 새탭에서 링크 열림  
+상대경로, 절대경로 둘다 가능
+
+* \<img>: 이미지
